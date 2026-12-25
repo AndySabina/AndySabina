@@ -23,7 +23,7 @@ You talk to the person who does the work, in English or Spanish.
 
 A Chrome extension that lets an AI agent use the browser you already have open. You choose how much it asks, watch every step and stop it whenever you want.
 
-<a href="https://github.com/AndySabina/gentle-shell-browser"><img src="https://raw.githubusercontent.com/AndySabina/gentle-shell-browser/HEAD/docs/images/overlay.png" alt="The agent about to click Subscribe on a demo page, with a pink cursor, a label of the step and a STOP button" width="560"></a>
+<a href="https://github.com/AndySabina/gentle-shell-browser"><img src="https://raw.githubusercontent.com/AndySabina/gentle-shell-browser/HEAD/docs/images/overlay.png" alt="The agent about to click Place order in a demo coffee shop, with a pink cursor, a label of the step and a STOP button" width="560"></a>
 
 TypeScript · Open source, MIT · [Case study](https://andysabina.com/work/gentle-shell-browser/)
 
