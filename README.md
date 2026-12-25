@@ -1,69 +1,49 @@
-<div align="center">
+<a href="https://andysabina.com/"><img src="assets/banner.png" alt="Web development and SEO to win more clients. Websites, online stores, web apps and SEO." width="100%"></a>
 
-# Andy Sabina
+# Hi, I'm Andy Sabina
 
-**Software Engineer · Austin, TX**
+I'm a freelance web developer and SEO consultant in the Austin, TX area. I build websites, online stores and web apps, and I help people find them on Google.
 
-You bring the need, I deliver the solution. I turn your requirements into a web solution that works, tested before it reaches your users, with AI where it saves your team time.
+You talk to the person who does the work, in English or Spanish.
 
-Open to full-time W-2 or contract-to-hire roles.
+**[Tell me about your project](https://andysabina.com/#contact)** · [See my work](https://andysabina.com/work/) · [LinkedIn](https://www.linkedin.com/in/andy-sabina/) · [En español](https://andysabina.com/es/)
 
-<p>
-  <a href="https://andysabina.com/">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-andysabina.com-111827?style=for-the-badge">
-  </a>
-  <a href="https://www.linkedin.com/in/andy-sabina/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-andy--sabina-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</p>
+## What I can do for you
 
-</div>
+| Web development, so people choose you | SEO, so people find you |
+| :-- | :-- |
+| [Websites](https://andysabina.com/web-development/websites/) | [SEO audit](https://andysabina.com/seo/seo-audit/) |
+| [Online stores](https://andysabina.com/web-development/ecommerce/) | [Local SEO](https://andysabina.com/seo/local-seo/) |
+| [Web apps](https://andysabina.com/web-development/web-apps/) | [Technical SEO](https://andysabina.com/seo/technical-seo/) |
+| [Website maintenance](https://andysabina.com/web-development/maintenance/) | [Keyword research](https://andysabina.com/seo/keyword-research/) |
 
----
+## Work you can open today
 
-## Projects
+### [Gentle Shell Browser](https://github.com/AndySabina/gentle-shell-browser)
 
-### [Reficera](https://andysabina.com/projects/reficera/)
+A Chrome extension that lets an AI agent use the browser you already have open. You choose how much it asks, watch every step and stop it whenever you want.
 
-Personal finance app · Live · English & Spanish
+<a href="https://github.com/AndySabina/gentle-shell-browser"><img src="https://raw.githubusercontent.com/AndySabina/gentle-shell-browser/HEAD/docs/images/overlay.png" alt="The agent about to click Subscribe on a demo page, with a pink cursor, a label of the step and a STOP button" width="560"></a>
 
-Plan a yearly budget, compare it with what you really spend each month and build a plan to pay off debt.
+TypeScript · Open source, MIT · [Case study](https://andysabina.com/work/gentle-shell-browser/)
 
-`Next.js` `TypeScript` `PostgreSQL`
+### [andysabina.com](https://andysabina.com/)
 
-[Read the case study](https://andysabina.com/projects/reficera/) · [Try the live demo](https://reficera.com)
+My own site: design, code and SEO in two languages. In December 2026 its home page scored 100 out of 100 in performance, accessibility, best practices and SEO on mobile. [Run the test yourself](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fandysabina.com%2F&form_factor=mobile).
 
-### [Gentle Shell Browser](https://andysabina.com/projects/gentle-shell-browser/)
+Astro · Tailwind CSS · Vercel
 
-Browser extension for coding agents · Open source · MIT
+### [Sdot](https://github.com/AndySabina/Sdot)
 
-Let a coding agent use the Chrome you already have open, inside its own tab group, while you watch every step and approve what it does.
+An Android app to talk to your Pi coding session by voice, like a phone call. Speech recognition runs on the phone, so no voice audio leaves it.
 
-`TypeScript` `Chrome Extensions` `WebSocket`
+Kotlin · Open source, MIT
 
-[Read the case study](https://andysabina.com/projects/gentle-shell-browser/) · [Source code](https://github.com/AndySabina/gentle-shell-browser)
+## How I work
 
----
+1. **First the plan, then you decide.** Nothing starts without your approval.
+2. **I look for the cause,** so the problem does not come back next week.
+3. **I use AI, and I check every decision.** It is a tool. The one responsible is me.
+4. **Tests run before every change goes live.**
 
-## What you gain
-
-- **Fewer rewrites:** I confirm the requirements before writing code.
-- **Fewer bugs in production:** every feature is built test-first (TDD).
-- **Faster delivery without cutting corners:** AI speeds up the work, tests keep it safe.
-- **No guessing what changed:** every pull request explains what changed and why.
-
----
-
-## Skills and tools
-
-**Foundations:** HTML · CSS · JavaScript<br>
-**Building with AI:** Claude Code · Pi · Gentle AI · Engram · Herdr<br>
-**Workflow:** Git · GitHub · Cloudflare
-
----
-
-<div align="center">
-
-**Have a role to fill? [Tell me about it on my portfolio](https://andysabina.com/#contact).**
-
-</div>
+**Need a site, or more people finding the one you have? [Write to me](https://andysabina.com/#contact).**
